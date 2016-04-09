@@ -14,7 +14,7 @@ Pookaari providing heart touching women's [fashion accessories](https://pookaari
 ![Scarves](https://pookaari.com/wedding/other2.jpg)
 ![Clutches](https://pookaari.com/media/catalog/product/cache/1/small_image/300x300/e9607dc71bc010050ca2ae6f644b84c1/_/m/_mg_9741-1.jpg)
 ![Handcrafted Jewelry](https://pookaari.com/media/catalog/product/cache/1/small_image/300x300/e9607dc71bc010050ca2ae6f644b84c1/p/k/pkpm19-_1_.jpg)
-https://pookaari.com/wedding/wed1.jpg
+![Wedding Jewellery](https://pookaari.com/wedding/wed1.jpg)
 
 You will get all these jewelry in an assortment of styles and outlines. Investigate the gathering now to get all the stylish fashion jewelry that suit your style. 
 
