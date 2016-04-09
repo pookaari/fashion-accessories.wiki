@@ -1,4 +1,4 @@
-Pookaari is an [Fashion Accessories](https://pookaari.com/) portal. It is an empowering new e business experience which offers extensive variety of designer accessories like [designer jewellery](https://pookaari.com/) and bags for women and other stylish designer accessories for men.
+Pookaari is an online [Fashion Accessories](https://pookaari.com/) portal. It is an empowering new e business experience which offers extensive variety of designer accessories like [designer jewellery](https://pookaari.com/) and bags for women and other stylish designer accessories for men.
 
 Pookaari is an online fashion retailer providing many kinds of products from top notch designers.
 
